@@ -245,6 +245,7 @@ input[type="range"]::-moz-range-thumb {
   }
 
   body:has(.investor-presentation) header,
+  body:has(.investor-presentation) .investor-onboarding,
   .investor-presentation .fixed {
     display: none !important;
   }

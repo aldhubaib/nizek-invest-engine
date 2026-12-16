@@ -21,7 +21,7 @@ export function InvestorOnboarding({ fullName, onEnter }: Props) {
 
   return (
     <div
-      className={`fixed inset-0 z-[100] overflow-y-auto bg-background text-foreground transition-opacity duration-700 ${
+      className={`investor-onboarding fixed inset-0 z-[100] overflow-y-auto bg-background text-foreground transition-opacity duration-700 ${
         leaving ? "pointer-events-none opacity-0" : "opacity-100"
       }`}
     >
