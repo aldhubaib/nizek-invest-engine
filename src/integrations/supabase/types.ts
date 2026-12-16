@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.17"
   }
   public: {
     Tables: {
@@ -33,6 +33,7 @@ export type Database = {
           submitted_at: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
@@ -107,6 +108,7 @@ export type Database = {
           status: Database["public"]["Enums"]["position_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           committed_at?: string | null
           committed_investor_id?: string | null
@@ -160,6 +162,7 @@ export type Database = {
           status: Database["public"]["Enums"]["fund_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -186,15 +189,16 @@ export type Database = {
           id: string
           investor_id: string
           occurred_at: string
-          payload: Json
+          payload: NonNullable<Json>
           session_id: string | null
         }
+        ComputedFields: never
         Insert: {
           event_type: Database["public"]["Enums"]["investor_event_type"]
           id?: string
           investor_id: string
           occurred_at?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           session_id?: string | null
         }
         Update: {
@@ -202,7 +206,7 @@ export type Database = {
           id?: string
           investor_id?: string
           occurred_at?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           session_id?: string | null
         }
         Relationships: [
@@ -234,6 +238,7 @@ export type Database = {
           updated_at: string
           view_count: number
         }
+        ComputedFields: never
         Insert: {
           active_seconds?: number
           first_viewed_at?: string
@@ -284,6 +289,7 @@ export type Database = {
           last_seen_at: string
           started_at: string
         }
+        ComputedFields: never
         Insert: {
           active_seconds?: number
           created_at?: string
@@ -339,6 +345,7 @@ export type Database = {
           total_visits: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           access_token_hash: string
           allocation_requested?: boolean
@@ -400,6 +407,7 @@ export type Database = {
           status: Database["public"]["Enums"]["company_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           country?: string
           created_at?: string
@@ -450,6 +458,7 @@ export type Database = {
           summary: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cash_balance?: number | null
           created_at?: string
@@ -505,6 +514,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
