@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Export presentations through the browser's local Save as PDF dialog with scoped print styles, so private content and current simulator results never leave the visitor's browser.

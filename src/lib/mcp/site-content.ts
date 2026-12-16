@@ -89,8 +89,8 @@ export async function buildHomePage() {
       body: [
         "Since 2009, Nizek has been building technology companies, products, and engineering teams across the GCC. Today, we are transforming that experience into a structured venture creation platform capable of launching multiple startups every year.",
       ],
-      cta: [{ label: "Explore the Investment", target: "#model" }],
-      ui: ui({ layout: "hero", columns: 1 }),
+      cta: [{ label: "Explore the Investment", target: "#model" }, { label: "Save as PDF" }],
+      ui: ui({ layout: "hero", columns: 1, hasInteractiveControl: true }),
     },
     {
       ...empty,

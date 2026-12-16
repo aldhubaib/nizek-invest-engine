@@ -7,6 +7,7 @@ import { EquitySection } from "@/components/site/EquitySection";
 import { TeamSection } from "@/components/site/TeamSection";
 import { Reveal, Section, SectionHeading } from "@/components/ui/primitives";
 import { ReserveSection } from "@/components/site/ReserveSection";
+import { PresentationPdfButton } from "@/components/site/PresentationPdfButton";
 import { multiple, number as fmtNumber } from "@/model/format";
 import {
   AVAILABLE_SEATS,
@@ -163,12 +164,15 @@ function PlatformPageBody() {
   );
 
   return (
-    <div>
+    <div className="investor-presentation">
       {/* 01 — Hero */}
       <section className="px-6 pb-24 pt-24 md:px-12 md:pb-32 md:pt-40">
         <div className="mx-auto w-full max-w-[1400px]">
           <Reveal>
-            <div className="label-xs">NIZEK · Venture creation platform · GCC</div>
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div className="label-xs">NIZEK · Venture creation platform · GCC</div>
+              <PresentationPdfButton />
+            </div>
           </Reveal>
           <Reveal delay={80}>
             <h1 className="display-xl mt-10 text-5xl md:text-8xl">

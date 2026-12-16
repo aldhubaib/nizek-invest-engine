@@ -231,3 +231,81 @@ input[type="range"]::-moz-range-thumb {
   transform-origin: center;
   animation: map-node-pulse 3.6s ease-in-out infinite;
 }
+
+/* Print the current, private presentation locally, including live simulator results. */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+
+  body:has(.investor-presentation) {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  body:has(.investor-presentation) header,
+  .investor-presentation .fixed {
+    display: none !important;
+  }
+
+  body:has(.investor-presentation) > div,
+  body:has(.investor-presentation) main {
+    display: block;
+    min-height: 0;
+  }
+
+  .investor-presentation .reveal,
+  .investor-presentation .reveal.is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .investor-presentation section {
+    padding: 6mm 8mm;
+    min-height: 0;
+    break-before: page;
+  }
+
+  .investor-presentation {
+    zoom: 0.65;
+  }
+
+  .investor-presentation .aspect-\[3\/4\] {
+    aspect-ratio: auto;
+    height: 360px;
+  }
+
+  .investor-presentation .aspect-\[3\/4\] img {
+    object-fit: contain;
+  }
+
+  .investor-presentation > section:first-child {
+    break-before: auto;
+  }
+
+  .investor-presentation h1 {
+    font-size: 56px;
+    line-height: 1.05;
+  }
+
+  .investor-presentation h2 {
+    font-size: 40px;
+    line-height: 1.1;
+    break-after: avoid;
+  }
+
+  .investor-presentation h3,
+  .investor-presentation p,
+  .investor-presentation .grid > *,
+  .investor-presentation svg,
+  .investor-presentation tr,
+  body:has(.investor-presentation) footer {
+    break-inside: avoid;
+  }
+
+  .investor-presentation .overflow-x-auto {
+    overflow: visible;
+  }
+}
