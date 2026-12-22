@@ -337,8 +337,13 @@ function PlatformPageBody() {
                 eyebrow: "Previous cohort",
                 desc: "A luxury car rental company in Dubai, UAE.",
               },
-              ...Array.from({ length: 6 }, (_, i) => ({
-                name: `Company ${String(i + 7).padStart(2, "0")}`,
+              {
+                name: "Gala",
+                eyebrow: "Previous cohort",
+                desc: "A barcode invitation platform for managing event attendance.",
+              },
+              ...Array.from({ length: 5 }, (_, i) => ({
+                name: `Company ${String(i + 8).padStart(2, "0")}`,
                 eyebrow: "Company placeholder",
                 desc: "Company name and description to be added.",
               })),
@@ -353,7 +358,7 @@ function PlatformPageBody() {
               ))}
             </div>
             <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-              This showcase has space for 12 companies. Six placeholders are ready for company names and details.
+              This showcase has space for 12 companies. Five placeholders are ready for company names and details.
             </p>
           </div>
 
