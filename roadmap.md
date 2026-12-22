@@ -1,9 +1,8 @@
 # Roadmap
 
 ## Current request
-- [x] Expand the previous-cohort showcase to 12 cards: Ad Space, Hazawy, and ten company placeholders.
-- [x] Separate Why Nizek success stories from previous-cohort companies; synchronize presentation content.
-- [x] Add six clearly marked temporary product-logo placeholders as requested by the owner.
+- [x] Add sector labels at the top left and status labels at the top right of previous-cohort cards.
+- [x] Use clearly marked dummy Live / Not live statuses, as requested by the owner.
 
 ## Next
 - [x] Admin generates private investor links from name + phone (no email sending); email optional.

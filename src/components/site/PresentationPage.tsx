@@ -309,76 +309,91 @@ function PlatformPageBody() {
               {[
               {
                 name: "Ad Space",
-                eyebrow: "",
+                sector: "Advertising",
+                status: "Live (dummy)",
                 desc: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
               },
               {
                 name: "Hazawy",
-                eyebrow: "",
+                sector: "Publishing",
+                status: "Not live (dummy)",
                 desc: "An AI-powered personalized publishing platform revolutionizing children's storytelling through scalable, on-demand content creation and production.",
               },
               {
                 name: "Hesah",
-                eyebrow: "",
+                sector: "Real Estate",
+                status: "Live (dummy)",
                 desc: "A Dubai-based real estate tokenization broker-dealer.",
               },
               {
                 name: "AiHub",
-                eyebrow: "",
+                sector: "Creator Economy",
+                status: "Not live (dummy)",
                 desc: "A marketplace for AI video creators.",
               },
               {
                 name: "Sawa",
-                eyebrow: "",
+                sector: "E-commerce",
+                status: "Live (dummy)",
                 desc: "An AI-powered product price comparison platform.",
               },
               {
                 name: "Gear",
-                eyebrow: "",
+                sector: "Car Rental",
+                status: "Not live (dummy)",
                 desc: "A luxury car rental company in Dubai, UAE.",
               },
               {
                 name: "Gala",
-                eyebrow: "",
+                sector: "Event Technology",
+                status: "Live (dummy)",
                 desc: "A barcode invitation platform for managing event attendance.",
               },
               {
                 name: "Sand",
-                eyebrow: "",
+                sector: "Accessible Mobility",
+                status: "Not live (dummy)",
                 desc: "An on-demand transportation platform for people with disabilities.",
               },
               {
                 name: "Amad",
-                eyebrow: "",
+                sector: "Skincare",
+                status: "Live (dummy)",
                 desc: "A marketplace for skincare products.",
               },
               {
                 name: "Baqah",
-                eyebrow: "",
+                sector: "Flowers",
+                status: "Not live (dummy)",
                 desc: "A wholesale flower marketplace serving businesses and consumers (B2B and B2C).",
               },
               {
                 name: "Tamam",
-                eyebrow: "",
+                sector: "Automotive Services",
+                status: "Live (dummy)",
                 desc: "A platform for delivery vehicle maintenance.",
               },
               {
                 name: "Hopo",
-                eyebrow: "",
+                sector: "Streaming",
+                status: "Not live (dummy)",
                 desc: "A streaming platform for kids.",
               },
               ].map((c, i) => (
                 <Reveal key={c.name} delay={(i % 2) * 120}>
                   <div className="flex h-full flex-col justify-between bg-background p-8 md:p-10">
-                    {c.eyebrow && <div className="label-xs text-subtle">{c.eyebrow}</div>}
-                    <div className={`display-xl text-4xl md:text-5xl${c.eyebrow ? " mt-10" : ""}`}>{c.name}</div>
+                    <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-4">
+                      <span className="label-xs min-w-0 text-subtle">{c.sector}</span>
+                      <span className="label-xs border border-border px-2 py-1 text-subtle">{c.status}</span>
+                    </div>
+                    <div className="display-xl mt-10 text-4xl md:text-5xl">{c.name}</div>
                     <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{c.desc}</p>
                   </div>
                 </Reveal>
               ))}
             </div>
             <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-              This showcase features 12 companies from Nizek's previous cohort.
+              This showcase features 12 companies from Nizek's previous cohort. Status labels are dummy examples, not verified company statuses.
             </p>
           </div>
 
