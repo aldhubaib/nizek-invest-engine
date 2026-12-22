@@ -107,9 +107,9 @@ export async function buildHomePage() {
         "Success stories — Dabdoob and Provin demonstrate Nizek’s experience building, scaling and supporting companies.",
         "Previous cohort — Before bringing our venture-building model to market, we tested it through our own cohort of companies. The previous cohort below reflects that experience.",
         "Portfolio overview — 12 Total Ventures: 2 Seed Round, 6 Launched, 1 Launching Soon, 3 In Development.",
-        "This showcase features 12 companies from Nizek's previous cohort.",
-        "Every named company shown here is a real venture that has been built or is currently being built through the Nizek Venture Studio.",
-        "Our portfolio spans multiple stages — from successful exits and funded companies to ventures currently under construction. We believe investors should evaluate our ability to repeatedly build companies, not just individual success stories.",
+        "Sector diversification — Our previous cohort is diversified across 11 sectors, with 12 ventures serving different industries and customer needs.",
+        "This breadth demonstrates our venture-building experience across multiple sectors, rather than a focus on a single industry.",
+        "Sector summary — Mobility & Transportation: 2 ventures. Advertising Technology, Digital Publishing, Financial Technology, Artificial Intelligence, Retail Technology, Event Technology, Beauty & Personal Care, Digital Commerce, Automotive Technology, Media & Entertainment: 1 venture each.",
       ],
       metrics: [
         { label: "Founded", value: "2009" },

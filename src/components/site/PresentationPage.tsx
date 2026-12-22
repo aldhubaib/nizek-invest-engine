@@ -417,22 +417,37 @@ function PlatformPageBody() {
                 </Reveal>
               ))}
             </div>
-            <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-              This showcase features 12 companies from Nizek's previous cohort.
-            </p>
           </div>
 
           <Reveal>
             <div className="mt-px border border-border bg-background p-8 md:p-10">
-              <p className="max-w-4xl text-xl leading-snug md:text-2xl">
-                Every named company shown here is a real venture that has been built or is currently being
-                built through the Nizek Venture Studio.
+              <div className="label-xs text-subtle">Sector diversification</div>
+              <p className="mt-6 max-w-4xl text-xl leading-snug md:text-2xl">
+                Our previous cohort is diversified across 11 sectors, with 12 ventures serving different industries and customer needs.
               </p>
               <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-                Our portfolio spans multiple stages — from successful exits and funded companies to
-                ventures currently under construction. We believe investors should evaluate our
-                ability to repeatedly build companies, not just individual success stories.
+                This breadth demonstrates our venture-building experience across multiple sectors, rather than a focus on a single industry.
               </p>
+              <dl className="mt-8 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
+                {[
+                  { sector: "Advertising Technology", count: 1 },
+                  { sector: "Digital Publishing", count: 1 },
+                  { sector: "Financial Technology", count: 1 },
+                  { sector: "Artificial Intelligence", count: 1 },
+                  { sector: "Retail Technology", count: 1 },
+                  { sector: "Mobility & Transportation", count: 2 },
+                  { sector: "Event Technology", count: 1 },
+                  { sector: "Beauty & Personal Care", count: 1 },
+                  { sector: "Digital Commerce", count: 1 },
+                  { sector: "Automotive Technology", count: 1 },
+                  { sector: "Media & Entertainment", count: 1 },
+                ].map((item) => (
+                  <div key={item.sector} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 border-t border-border pt-4">
+                    <dt className="text-sm text-muted-foreground">{item.sector}</dt>
+                    <dd className="text-sm">{item.count} {item.count === 1 ? "venture" : "ventures"}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </Reveal>
         </div>
