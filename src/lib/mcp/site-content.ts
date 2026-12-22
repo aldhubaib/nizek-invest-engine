@@ -131,57 +131,46 @@ export async function buildHomePage() {
         },
         {
           title: "Ad Space",
-          index: "Previous cohort",
           body: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
         },
         {
           title: "Hazawy",
-          index: "Previous cohort",
           body: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
         },
         {
           title: "Hesah",
-          index: "Previous cohort",
           body: "A Dubai-based real estate tokenization broker-dealer.",
         },
         {
           title: "AiHub",
-          index: "Previous cohort",
           body: "A marketplace for AI video creators.",
         },
         {
           title: "Sawa",
-          index: "Previous cohort",
           body: "An AI-powered product price comparison platform.",
         },
         {
           title: "Gear",
-          index: "Previous cohort",
           body: "A luxury car rental company in Dubai, UAE.",
         },
         {
           title: "Gala",
-          index: "Previous cohort",
           body: "A barcode invitation platform for managing event attendance.",
         },
         {
           title: "Sand",
-          index: "Previous cohort",
           body: "An on-demand transportation platform for people with disabilities.",
         },
         {
           title: "Amad",
-          index: "Previous cohort",
           body: "A marketplace for skincare products.",
         },
         {
           title: "Baqah",
-          index: "Previous cohort",
           body: "A wholesale flower marketplace serving businesses and consumers (B2B and B2C).",
         },
         {
           title: "Tamam",
-          index: "Previous cohort",
           body: "A platform for delivery vehicle maintenance.",
         },
         ...Array.from({ length: 1 }, (_, i) => ({

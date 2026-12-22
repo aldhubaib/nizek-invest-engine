@@ -309,57 +309,57 @@ function PlatformPageBody() {
               {[
               {
                 name: "Ad Space",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
               },
               {
                 name: "Hazawy",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
               },
               {
                 name: "Hesah",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A Dubai-based real estate tokenization broker-dealer.",
               },
               {
                 name: "AiHub",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A marketplace for AI video creators.",
               },
               {
                 name: "Sawa",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "An AI-powered product price comparison platform.",
               },
               {
                 name: "Gear",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A luxury car rental company in Dubai, UAE.",
               },
               {
                 name: "Gala",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A barcode invitation platform for managing event attendance.",
               },
               {
                 name: "Sand",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "An on-demand transportation platform for people with disabilities.",
               },
               {
                 name: "Amad",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A marketplace for skincare products.",
               },
               {
                 name: "Baqah",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A wholesale flower marketplace serving businesses and consumers (B2B and B2C).",
               },
               {
                 name: "Tamam",
-                eyebrow: "Previous cohort",
+                eyebrow: "",
                 desc: "A platform for delivery vehicle maintenance.",
               },
               ...Array.from({ length: 1 }, (_, i) => ({
@@ -370,8 +370,8 @@ function PlatformPageBody() {
               ].map((c, i) => (
                 <Reveal key={c.name} delay={(i % 2) * 120}>
                   <div className="flex h-full flex-col justify-between bg-background p-8 md:p-10">
-                    <div className="label-xs text-subtle">{c.eyebrow}</div>
-                    <div className="display-xl mt-10 text-4xl md:text-5xl">{c.name}</div>
+                    {c.eyebrow && <div className="label-xs text-subtle">{c.eyebrow}</div>}
+                    <div className={`display-xl text-4xl md:text-5xl${c.eyebrow ? " mt-10" : ""}`}>{c.name}</div>
                     <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{c.desc}</p>
                   </div>
                 </Reveal>
