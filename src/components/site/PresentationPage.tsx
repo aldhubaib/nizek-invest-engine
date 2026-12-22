@@ -305,7 +305,7 @@ function PlatformPageBody() {
             <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
               Before bringing our venture-building model to market, we tested it through our own cohort of companies. The previous cohort below reflects that experience.
             </p>
-            <div className="mt-10 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2">
+            <div className="mt-10 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
               {[
               {
                 name: "Ad Space",
