@@ -407,11 +407,15 @@ function PlatformPageBody() {
                     </div>
                     <div className="display-xl mt-10 text-4xl md:text-5xl">{c.name}</div>
                     <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{c.desc}</p>
-                      <div className="mt-8 border-t border-border pt-6">
-                        <p className="text-sm text-subtle">Operating markets</p>
-                        <p className="mt-3 text-sm leading-relaxed">🇰🇼 Kuwait · 🇶🇦 Qatar</p>
-                        <p className="mt-5 text-sm text-subtle">Upcoming expansion</p>
-                        <p className="mt-3 text-sm leading-relaxed">🇦🇪 UAE</p>
+                      <div className="mt-8 grid grid-cols-2 gap-4 border-t border-border pt-6">
+                        <div className="min-w-0">
+                          <p className="text-sm text-subtle">Operating markets</p>
+                          <p className="mt-3 text-sm leading-relaxed">🇰🇼 Kuwait · 🇶🇦 Qatar</p>
+                        </div>
+                        <div className="min-w-0">
+                          <p className="text-sm text-subtle">Upcoming expansion</p>
+                          <p className="mt-3 text-sm leading-relaxed">🇦🇪 UAE</p>
+                        </div>
                       </div>
                   </div>
                 </Reveal>
