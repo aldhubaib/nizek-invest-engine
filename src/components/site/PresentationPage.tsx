@@ -234,13 +234,32 @@ function PlatformPageBody() {
           </Reveal>
         </div>
 
+        <div className="mt-24">
+          <div className="label-xs">Products shipped</div>
+          <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            Selected product logos — temporary placeholders pending the final brand assets.
+          </p>
+          <div className="mt-10 grid grid-cols-2 gap-px border border-border bg-border md:grid-cols-3 lg:grid-cols-6">
+            {["01", "02", "03", "04", "05", "06"].map((index, i) => (
+              <Reveal key={index} delay={i * 60}>
+                <div className="flex h-full min-h-44 flex-col items-center justify-center gap-5 bg-background p-6">
+                  <div aria-hidden="true" className="flex size-14 items-center justify-center rounded-full border-2 border-foreground text-lg font-semibold tracking-tight">
+                    P{index}
+                  </div>
+                  <span className="label-xs text-muted-foreground">Product {index}</span>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+
         {/* Track record */}
         <div className="mt-24">
-          <div className="label-xs">Track record</div>
+          <div className="label-xs">Success stories</div>
           <p className="mt-8 max-w-3xl text-base leading-relaxed text-muted-foreground">
-            Real companies built through the Nizek Venture Studio.
+            Dabdoob and Provin demonstrate Nizek’s experience building, scaling and supporting companies.
           </p>
-          <div className="mt-10 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2">
             <Reveal>
               <div className="flex h-full flex-col justify-between bg-foreground p-8 text-background md:p-10">
                 <div className="label-xs opacity-60">Success story</div>
@@ -265,20 +284,6 @@ function PlatformPageBody() {
                 milestoneLabel: "Series A",
                 milestone: "Successfully completed its Series A funding round.",
               },
-              {
-                name: "Ad Space",
-                eyebrow: "Currently building",
-                desc: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
-                milestoneLabel: "Next milestone",
-                milestone: "Preparing for Seed funding within approximately six months.",
-              },
-              {
-                name: "Hazawy",
-                eyebrow: "Currently building",
-                desc: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
-                milestoneLabel: "Next milestone",
-                milestone: "Preparing for Seed funding within approximately four months.",
-              },
             ].map((c, i) => (
               <Reveal key={c.name} delay={(i + 1) * 120}>
                 <div className="flex h-full flex-col justify-between bg-background p-8 md:p-10">
@@ -293,6 +298,46 @@ function PlatformPageBody() {
               </Reveal>
             ))}
 
+          </div>
+
+          <div className="mt-16">
+            <div className="label-xs">Previous cohort</div>
+            <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
+              Ad Space and Hazawy are companies from Nizek’s previous cohort, progressing toward their next milestones.
+            </p>
+            <div className="mt-10 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2">
+              {[
+              {
+                name: "Ad Space",
+                eyebrow: "Previous cohort",
+                desc: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
+                milestoneLabel: "Next milestone",
+                milestone: "Preparing for Seed funding within approximately six months.",
+              },
+              {
+                name: "Hazawy",
+                eyebrow: "Previous cohort",
+                desc: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
+                milestoneLabel: "Next milestone",
+                milestone: "Preparing for Seed funding within approximately four months.",
+              },
+              ].map((c, i) => (
+                <Reveal key={c.name} delay={i * 120}>
+                  <div className="flex h-full flex-col justify-between bg-background p-8 md:p-10">
+                    <div className="label-xs text-subtle">{c.eyebrow}</div>
+                    <div className="display-xl mt-10 text-4xl md:text-5xl">{c.name}</div>
+                    <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{c.desc}</p>
+                    <div className="mt-8">
+                      <div className="label-xs">{c.milestoneLabel}</div>
+                      <p className="mt-3 text-sm leading-relaxed">{c.milestone}</p>
+                    </div>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+            <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
+              More companies will be added to this showcase.
+            </p>
           </div>
 
           <Reveal>

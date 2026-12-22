@@ -1,5 +1,9 @@
 # Roadmap
 
+## Current request
+- [x] Separate Why Nizek success stories from previous-cohort companies; synchronize presentation content.
+- [x] Add six clearly marked temporary product-logo placeholders as requested by the owner.
+
 ## Next
 - [x] Admin generates private investor links from name + phone (no email sending); email optional.
 - [x] Investor Access Dashboard v1: add investor (name + mobile only), copyable private link, opened/visits/time table, ordered section-engagement bars, simulator used flag, allocation request surfaced.
