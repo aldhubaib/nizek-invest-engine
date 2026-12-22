@@ -311,29 +311,21 @@ function PlatformPageBody() {
                 name: "Ad Space",
                 eyebrow: "Previous cohort",
                 desc: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
-                milestoneLabel: "Next milestone",
-                milestone: "Preparing for Seed funding within approximately six months.",
               },
               {
                 name: "Hazawy",
                 eyebrow: "Previous cohort",
                 desc: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
-                milestoneLabel: "Next milestone",
-                milestone: "Preparing for Seed funding within approximately four months.",
               },
               {
                 name: "Hesah",
                 eyebrow: "Previous cohort",
                 desc: "A Dubai-based real estate tokenization broker-dealer.",
-                milestoneLabel: "Next milestone",
-                milestone: "Details to be added.",
               },
               ...Array.from({ length: 9 }, (_, i) => ({
                 name: `Company ${String(i + 4).padStart(2, "0")}`,
                 eyebrow: "Company placeholder",
                 desc: "Company name and description to be added.",
-                milestoneLabel: "Next milestone",
-                milestone: "Details to be added.",
               })),
               ].map((c, i) => (
                 <Reveal key={c.name} delay={(i % 2) * 120}>
@@ -341,10 +333,6 @@ function PlatformPageBody() {
                     <div className="label-xs text-subtle">{c.eyebrow}</div>
                     <div className="display-xl mt-10 text-4xl md:text-5xl">{c.name}</div>
                     <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{c.desc}</p>
-                    <div className="mt-8">
-                      <div className="label-xs">{c.milestoneLabel}</div>
-                      <p className="mt-3 text-sm leading-relaxed">{c.milestone}</p>
-                    </div>
                   </div>
                 </Reveal>
               ))}
