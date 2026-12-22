@@ -315,7 +315,7 @@ function PlatformPageBody() {
               {
                 name: "Hazawy",
                 eyebrow: "",
-                desc: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
+                desc: "An AI-powered personalized publishing platform revolutionizing children's storytelling through scalable, on-demand content creation and production.",
               },
               {
                 name: "Hesah",

@@ -135,7 +135,7 @@ export async function buildHomePage() {
         },
         {
           title: "Hazawy",
-          body: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
+          body: "An AI-powered personalized publishing platform revolutionizing children's storytelling through scalable, on-demand content creation and production.",
         },
         {
           title: "Hesah",
