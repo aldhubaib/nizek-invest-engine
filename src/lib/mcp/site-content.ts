@@ -106,7 +106,7 @@ export async function buildHomePage() {
         "Products shipped — Through our CTO-as-a-service offering, we provide technology leadership and have shipped these products for our clients.",
         "Success stories — Dabdoob and Provin demonstrate Nizek’s experience building, scaling and supporting companies.",
         "Previous cohort — Before bringing our venture-building model to market, we tested it through our own cohort of companies. The previous cohort below reflects that experience.",
-        "This showcase has space for 12 companies. Seven placeholders are ready for company names and details.",
+        "This showcase has space for 12 companies. Six placeholders are ready for company names and details.",
         "Every named company shown here is a real venture that has been built or is currently being built through the Nizek Venture Studio.",
         "Our portfolio spans multiple stages — from successful exits and funded companies to ventures currently under construction. We believe investors should evaluate our ability to repeatedly build companies, not just individual success stories.",
       ],
@@ -154,8 +154,13 @@ export async function buildHomePage() {
           index: "Previous cohort",
           body: "An AI-powered product price comparison platform.",
         },
-        ...Array.from({ length: 7 }, (_, i) => ({
-          title: `Company ${String(i + 6).padStart(2, "0")}`,
+        {
+          title: "Gear",
+          index: "Previous cohort",
+          body: "A luxury car rental company in Dubai, UAE.",
+        },
+        ...Array.from({ length: 6 }, (_, i) => ({
+          title: `Company ${String(i + 7).padStart(2, "0")}`,
           index: "Company placeholder",
           body: "Company name and description to be added.",
         })),
