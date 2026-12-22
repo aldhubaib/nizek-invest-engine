@@ -311,7 +311,7 @@ function PlatformPageBody() {
                 name: "Ad Space",
                 sector: "Advertising",
                 status: "Live (dummy)",
-                desc: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
+                desc: "AI-powered digital advertising infrastructure for the regional out-of-home media industry.",
               },
               {
                 name: "Hazawy",

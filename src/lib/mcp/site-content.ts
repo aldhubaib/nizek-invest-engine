@@ -133,7 +133,7 @@ export async function buildHomePage() {
           title: "Ad Space",
           index: "Advertising",
           note: "Live (dummy)",
-          body: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
+          body: "AI-powered digital advertising infrastructure for the regional out-of-home media industry.",
         },
         {
           title: "Hazawy",
