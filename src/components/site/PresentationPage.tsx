@@ -321,8 +321,15 @@ function PlatformPageBody() {
                 milestoneLabel: "Next milestone",
                 milestone: "Preparing for Seed funding within approximately four months.",
               },
-              ...Array.from({ length: 10 }, (_, i) => ({
-                name: `Company ${String(i + 3).padStart(2, "0")}`,
+              {
+                name: "Hesah",
+                eyebrow: "Previous cohort",
+                desc: "A Dubai-based real estate tokenization broker-dealer.",
+                milestoneLabel: "Next milestone",
+                milestone: "Details to be added.",
+              },
+              ...Array.from({ length: 9 }, (_, i) => ({
+                name: `Company ${String(i + 4).padStart(2, "0")}`,
                 eyebrow: "Company placeholder",
                 desc: "Company name and description to be added.",
                 milestoneLabel: "Next milestone",
@@ -343,7 +350,7 @@ function PlatformPageBody() {
               ))}
             </div>
             <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-              This showcase has space for 12 companies. Ten placeholders are ready for company names and details.
+              This showcase has space for 12 companies. Nine placeholders are ready for company names and details.
             </p>
           </div>
 
