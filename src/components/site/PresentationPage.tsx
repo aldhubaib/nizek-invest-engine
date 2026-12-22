@@ -309,75 +309,75 @@ function PlatformPageBody() {
               {[
               {
                 name: "Ad Space",
-                sector: "Advertising",
-                status: "Live (dummy)",
-                desc: "AI-powered digital advertising infrastructure for the regional out-of-home media industry.",
+                sector: "Advertising Technology",
+                status: "Seed Round",
+                desc: "An AI-powered digital advertising platform connecting advertisers with out-of-home media networks, simplifying campaign planning, execution and regional distribution.",
               },
               {
                 name: "Hazawy",
-                sector: "Publishing",
-                status: "Not live (dummy)",
-                desc: "An AI-powered personalized publishing platform revolutionizing children's storytelling through scalable, on-demand content creation and production.",
+                sector: "Digital Publishing",
+                status: "Seed Round",
+                desc: "A personalized children's publishing platform combining customized storytelling, illustrations and on-demand production to deliver unique reading experiences at scale.",
               },
               {
                 name: "Hesah",
-                sector: "Real Estate",
-                status: "Live (dummy)",
-                desc: "A Dubai-based real estate tokenization broker-dealer.",
+                sector: "Financial Technology",
+                status: "In Development",
+                desc: "A real estate tokenization brokerage platform designed to democratize property investment through fractional ownership and digital asset trading.",
               },
               {
                 name: "AiHub",
-                sector: "Creator Economy",
-                status: "Not live (dummy)",
-                desc: "A marketplace for AI video creators.",
+                sector: "Artificial Intelligence",
+                status: "Launching Soon",
+                desc: "An AI-powered creative marketplace connecting businesses with AI content creators, enabling scalable and cost-efficient video production.",
               },
               {
                 name: "Sawa",
-                sector: "E-commerce",
-                status: "Live (dummy)",
-                desc: "An AI-powered product price comparison platform.",
+                sector: "Retail Technology",
+                status: "In Development",
+                desc: "An AI-powered shopping intelligence platform helping consumers discover products, compare alternatives and make more informed purchasing decisions.",
               },
               {
                 name: "Gear",
-                sector: "Car Rental",
-                status: "Not live (dummy)",
-                desc: "A luxury car rental company in Dubai, UAE.",
+                sector: "Mobility & Transportation",
+                status: "Launched",
+                desc: "A premium car rental platform connecting customers with luxury vehicles across the GCC, delivering a seamless digital rental experience.",
               },
               {
                 name: "Gala",
                 sector: "Event Technology",
-                status: "Live (dummy)",
-                desc: "A barcode invitation platform for managing event attendance.",
+                status: "Launched",
+                desc: "A digital event management platform streamlining ticketing, access control and attendee management for event organizers.",
               },
               {
                 name: "Sand",
-                sector: "Accessible Mobility",
-                status: "Not live (dummy)",
-                desc: "An on-demand transportation platform for people with disabilities.",
+                sector: "Mobility & Transportation",
+                status: "Launched",
+                desc: "A specialized transportation platform providing accessible, on-demand mobility services for people with disabilities and individuals with mobility needs.",
               },
               {
                 name: "Amad",
-                sector: "Skincare",
-                status: "Live (dummy)",
-                desc: "A marketplace for skincare products.",
+                sector: "Beauty & Personal Care",
+                status: "Launched",
+                desc: "A specialized digital marketplace connecting consumers with skincare products and brands, delivering a focused and convenient shopping experience.",
               },
               {
                 name: "Baqah",
-                sector: "Flowers",
-                status: "Not live (dummy)",
-                desc: "A wholesale flower marketplace serving businesses and consumers (B2B and B2C).",
+                sector: "Digital Commerce",
+                status: "Launched",
+                desc: "A digital flower marketplace connecting wholesale suppliers, retailers and consumers, streamlining procurement and distribution across the floral industry.",
               },
               {
                 name: "Tamam",
-                sector: "Automotive Services",
-                status: "Live (dummy)",
-                desc: "A platform for delivery vehicle maintenance.",
+                sector: "Automotive Technology",
+                status: "Launched",
+                desc: "A vehicle maintenance platform designed for commercial fleets, helping logistics and delivery companies reduce operational downtime and simplify maintenance management.",
               },
               {
                 name: "Hopo",
-                sector: "Streaming",
-                status: "Not live (dummy)",
-                desc: "A streaming platform for kids.",
+                sector: "Media & Entertainment",
+                status: "In Development",
+                desc: "A dedicated digital streaming platform for children's entertainment, designed to deliver age-appropriate content through a specialized viewing experience.",
               },
               ].map((c, i) => (
                 <Reveal key={c.name} delay={(i % 2) * 120}>
@@ -399,7 +399,7 @@ function PlatformPageBody() {
               ))}
             </div>
             <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-              This showcase features 12 companies from Nizek's previous cohort. Status labels are dummy examples, not verified company statuses.
+              This showcase features 12 companies from Nizek's previous cohort.
             </p>
           </div>
 

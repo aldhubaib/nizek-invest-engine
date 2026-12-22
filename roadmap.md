@@ -2,7 +2,7 @@
 
 ## Current request
 - [x] Add sector labels at the top left and status labels at the top right of previous-cohort cards.
-- [x] Use clearly marked dummy Live / Not live statuses, as requested by the owner.
+- [x] Show the owner's supplied sector, description and status for each previous-cohort company.
 
 ## Next
 - [x] Admin generates private investor links from name + phone (no email sending); email optional.
