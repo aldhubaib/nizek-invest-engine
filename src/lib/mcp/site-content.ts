@@ -109,7 +109,7 @@ export async function buildHomePage() {
         "Portfolio overview — 12 Total Ventures: 2 Seed Round, 6 Launched, 1 Launching Soon, 3 In Development.",
         "Sector diversification — Our previous cohort is diversified across 11 sectors, with 12 ventures serving different industries and customer needs.",
         "This breadth demonstrates our venture-building experience across multiple sectors, rather than a focus on a single industry.",
-        "Sector summary — Mobility & Transportation: 2 ventures. Advertising Technology, Digital Publishing, Financial Technology, Artificial Intelligence, Retail Technology, Event Technology, Beauty & Personal Care, Digital Commerce, Automotive Technology, Media & Entertainment: 1 venture each.",
+        "Sector summary — Mobility & Transportation: 2 ventures. Advertising Technology, Digital Publishing, Financial Technology, Artificial Intelligence, Retail Technology, Event Technology, Beauty & Personal Care, E-commerce, Automotive Technology, Media & Entertainment: 1 venture each.",
       ],
       metrics: [
         { label: "Founded", value: "2009" },
@@ -186,7 +186,7 @@ export async function buildHomePage() {
         },
         {
           title: "Baqah",
-          index: "Digital Commerce",
+          index: "E-commerce",
           note: "Launched",
           body: "A digital flower marketplace connecting wholesale suppliers, retailers and consumers, streamlining procurement and distribution across the floral industry. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
         },

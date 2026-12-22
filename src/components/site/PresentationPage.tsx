@@ -382,7 +382,7 @@ function PlatformPageBody() {
               },
               {
                 name: "Baqah",
-                sector: "Digital Commerce",
+                sector: "E-commerce",
                 status: "Launched",
                 desc: "A digital flower marketplace connecting wholesale suppliers, retailers and consumers, streamlining procurement and distribution across the floral industry.",
               },
@@ -438,7 +438,7 @@ function PlatformPageBody() {
                   { sector: "Mobility & Transportation", count: 2 },
                   { sector: "Event Technology", count: 1 },
                   { sector: "Beauty & Personal Care", count: 1 },
-                  { sector: "Digital Commerce", count: 1 },
+                  { sector: "E-commerce", count: 1 },
                   { sector: "Automotive Technology", count: 1 },
                   { sector: "Media & Entertainment", count: 1 },
                 ].map((item) => (
