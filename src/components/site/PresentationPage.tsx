@@ -305,6 +305,25 @@ function PlatformPageBody() {
             <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
               Before bringing our venture-building model to market, we tested it through our own cohort of companies. The previous cohort below reflects that experience.
             </p>
+            <Reveal>
+              <div className="mt-10 border border-border p-8 md:p-10">
+                <div className="label-xs text-subtle">Portfolio overview</div>
+                <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-5">
+                  {[
+                    { value: "12", label: "Total Ventures" },
+                    { value: "2", label: "Seed Round" },
+                    { value: "6", label: "Launched" },
+                    { value: "1", label: "Launching Soon" },
+                    { value: "3", label: "In Development" },
+                  ].map((stat) => (
+                    <div key={stat.label} className="flex flex-col-reverse">
+                      <dt className="mt-3 text-sm text-muted-foreground">{stat.label}</dt>
+                      <dd className="display-xl text-5xl md:text-6xl">{stat.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            </Reveal>
             <div className="mt-10 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
               {[
               {
