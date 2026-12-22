@@ -403,7 +403,7 @@ function PlatformPageBody() {
                   <div className="flex h-full flex-col justify-between bg-background p-8 md:p-10">
                     <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4">
                       <span className="label-xs min-w-0 text-subtle">{c.sector}</span>
-                      <span className="label-xs border border-border px-2 py-1 text-subtle">{c.status}</span>
+                      <span className="label-xs border border-foreground bg-foreground px-2 py-1 text-background">{c.status}</span>
                     </div>
                     <div className="display-xl mt-10 text-4xl md:text-5xl">{c.name}</div>
                     <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{c.desc}</p>
