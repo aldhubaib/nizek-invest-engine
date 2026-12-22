@@ -13,10 +13,10 @@ async def main():
         try:
             await page.goto('http://localhost:8080/login?next=%2Fpresentation', wait_until='domcontentloaded')
             await expect(page.get_by_role('button', name='Save as PDF', exact=True)).to_be_visible()
-            tags = page.locator('#why').locator('span').filter(has_text=re.compile(r'^(Seed Round|Launched|Launching Soon|In Development)$'))
-            await expect(tags).to_have_text(['Seed Round'] * 2 + ['Launched'] * 6 + ['Launching Soon'] + ['In Development'] * 3)
+            tags = page.locator('#why').locator('span').filter(has_text=re.compile(r'^(Seed Round|Launched|Launching Soon|In Progress)$'))
+            await expect(tags).to_have_text(['Seed Round'] * 2 + ['Launched'] * 6 + ['Launching Soon'] + ['In Progress'] * 3)
             await tags.first.screenshot(path='/tmp/browser/company-order/first-tag.png')
-            print('PASS: 12 company cards ordered Seed Round, Launched, Launching Soon, In Development')
+            print('PASS: 12 company cards ordered Seed Round, Launched, Launching Soon, In Progress')
         except Exception:
             print(await page.locator('body').aria_snapshot())
             raise

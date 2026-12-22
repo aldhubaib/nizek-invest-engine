@@ -314,7 +314,7 @@ function PlatformPageBody() {
                     { value: "2", label: "Seed Round" },
                     { value: "6", label: "Launched" },
                     { value: "1", label: "Launching Soon" },
-                    { value: "3", label: "In Development" },
+                    { value: "3", label: "In Progress" },
                   ].map((stat) => (
                     <div key={stat.label} className="flex flex-col-reverse">
                       <dt className="mt-3 text-sm text-muted-foreground">{stat.label}</dt>
@@ -401,7 +401,7 @@ function PlatformPageBody() {
               {
                 name: "Hesah",
                 sector: "Financial Technology",
-                status: "In Development",
+                status: "In Progress",
                 desc: "A real estate tokenization brokerage platform designed to democratize property investment through fractional ownership and digital asset trading.",
                 markets: "🇦🇪 UAE (Dubai)",
                 expansion: "—",
@@ -409,7 +409,7 @@ function PlatformPageBody() {
               {
                 name: "Sawa",
                 sector: "Retail Technology",
-                status: "In Development",
+                status: "In Progress",
                 desc: "An AI-powered shopping intelligence platform helping consumers discover products, compare alternatives and make more informed purchasing decisions.",
                 markets: "To confirm",
                 expansion: "—",
@@ -417,7 +417,7 @@ function PlatformPageBody() {
               {
                 name: "Hopo",
                 sector: "Media & Entertainment",
-                status: "In Development",
+                status: "In Progress",
                 desc: "A dedicated digital streaming platform for children's entertainment, designed to deliver age-appropriate content through a specialized viewing experience.",
                 markets: "GCC",
                 expansion: "—",
