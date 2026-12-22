@@ -331,72 +331,96 @@ function PlatformPageBody() {
                 sector: "Advertising Technology",
                 status: "Seed Round",
                 desc: "An AI-powered digital advertising platform connecting advertisers with out-of-home media networks, simplifying campaign planning, execution and regional distribution.",
+                markets: "🇰🇼 Kuwait · 🇶🇦 Qatar",
+                expansion: "🇦🇪 UAE",
               },
               {
                 name: "Hazawy",
                 sector: "Digital Publishing",
                 status: "Seed Round",
                 desc: "A personalized children's publishing platform combining customized storytelling, illustrations and on-demand production to deliver unique reading experiences at scale.",
+                markets: "GCC",
+                expansion: "—",
               },
               {
                 name: "Gear",
                 sector: "Mobility & Transportation",
                 status: "Launched",
                 desc: "A premium car rental platform connecting customers with luxury vehicles across the GCC, delivering a seamless digital rental experience.",
+                markets: "🇰🇼 Kuwait · 🇦🇪 UAE",
+                expansion: "—",
               },
               {
                 name: "Gala",
                 sector: "Event Technology",
                 status: "Launched",
                 desc: "A digital event management platform streamlining ticketing, access control and attendee management for event organizers.",
+                markets: "🇰🇼 Kuwait · 🇶🇦 Qatar",
+                expansion: "—",
               },
               {
                 name: "Sand",
                 sector: "Mobility & Transportation",
                 status: "Launched",
                 desc: "A specialized transportation platform providing accessible, on-demand mobility services for people with disabilities and individuals with mobility needs.",
+                markets: "🇰🇼 Kuwait",
+                expansion: "—",
               },
               {
                 name: "Amad",
                 sector: "Beauty & Personal Care",
                 status: "Launched",
                 desc: "A specialized digital marketplace connecting consumers with skincare products and brands, delivering a focused and convenient shopping experience.",
+                markets: "🇰🇼 Kuwait",
+                expansion: "🇶🇦 Qatar · 🇦🇪 UAE",
               },
               {
                 name: "Baqah",
                 sector: "E-commerce",
                 status: "Launched",
                 desc: "A digital flower marketplace connecting wholesale suppliers, retailers and consumers, streamlining procurement and distribution across the floral industry.",
+                markets: "🇰🇼 Kuwait",
+                expansion: "🇶🇦 Qatar",
               },
               {
                 name: "Tamam",
                 sector: "Automotive Technology",
                 status: "Launched",
                 desc: "A vehicle maintenance platform designed for commercial fleets, helping logistics and delivery companies reduce operational downtime and simplify maintenance management.",
+                markets: "🇰🇼 Kuwait",
+                expansion: "🇸🇦 Saudi Arabia",
               },
               {
                 name: "AiHub",
                 sector: "Artificial Intelligence",
                 status: "Launching Soon",
                 desc: "An AI-powered creative marketplace connecting businesses with AI content creators, enabling scalable and cost-efficient video production.",
+                markets: "To confirm",
+                expansion: "—",
               },
               {
                 name: "Hesah",
                 sector: "Financial Technology",
                 status: "In Development",
                 desc: "A real estate tokenization brokerage platform designed to democratize property investment through fractional ownership and digital asset trading.",
+                markets: "🇦🇪 UAE (Dubai)",
+                expansion: "—",
               },
               {
                 name: "Sawa",
                 sector: "Retail Technology",
                 status: "In Development",
                 desc: "An AI-powered shopping intelligence platform helping consumers discover products, compare alternatives and make more informed purchasing decisions.",
+                markets: "To confirm",
+                expansion: "—",
               },
               {
                 name: "Hopo",
                 sector: "Media & Entertainment",
                 status: "In Development",
                 desc: "A dedicated digital streaming platform for children's entertainment, designed to deliver age-appropriate content through a specialized viewing experience.",
+                markets: "GCC",
+                expansion: "—",
               },
               ].map((c, i) => (
                 <Reveal key={c.name} delay={(i % 2) * 120}>
@@ -410,11 +434,11 @@ function PlatformPageBody() {
                       <div className="mt-8 grid grid-cols-2 gap-4 border-t border-border pt-6">
                         <div className="min-w-0">
                           <p className="text-sm text-subtle">Operating markets</p>
-                          <p className="mt-3 text-sm leading-relaxed">🇰🇼 Kuwait · 🇶🇦 Qatar</p>
+                          <p className="mt-3 text-sm leading-relaxed">{c.markets}</p>
                         </div>
                         <div className="min-w-0">
                           <p className="text-sm text-subtle">Upcoming expansion</p>
-                          <p className="mt-3 text-sm leading-relaxed">🇦🇪 UAE</p>
+                          <p className="mt-3 text-sm leading-relaxed">{c.expansion}</p>
                         </div>
                       </div>
                   </div>
