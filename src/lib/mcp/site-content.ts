@@ -105,7 +105,7 @@ export async function buildHomePage() {
         "The capital is not being used to discover whether Nizek can build companies. It is being used to apply an existing capability across a larger portfolio.",
         "Products shipped — selected product logos, with six temporary placeholders pending the final brand assets.",
         "Success stories — Dabdoob and Provin demonstrate Nizek’s experience building, scaling and supporting companies.",
-        "Previous cohort — Ad Space and Hazawy are companies from Nizek’s previous cohort, progressing toward their next milestones.",
+        "Previous cohort — Before bringing our venture-building model to market, we tested it through our own cohort of companies. The previous cohort below reflects that experience.",
         "This showcase has space for 12 companies. Ten placeholders are ready for company names and details.",
         "Every named company shown here is a real venture that has been built or is currently being built through the Nizek Venture Studio.",
         "Our portfolio spans multiple stages — from successful exits and funded companies to ventures currently under construction. We believe investors should evaluate our ability to repeatedly build companies, not just individual success stories.",
