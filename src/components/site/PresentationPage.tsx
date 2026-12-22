@@ -362,11 +362,11 @@ function PlatformPageBody() {
                 eyebrow: "",
                 desc: "A platform for delivery vehicle maintenance.",
               },
-              ...Array.from({ length: 1 }, (_, i) => ({
-                name: `Company ${String(i + 12).padStart(2, "0")}`,
-                eyebrow: "Company placeholder",
-                desc: "Company name and description to be added.",
-              })),
+              {
+                name: "Hopo",
+                eyebrow: "",
+                desc: "A streaming platform for kids.",
+              },
               ].map((c, i) => (
                 <Reveal key={c.name} delay={(i % 2) * 120}>
                   <div className="flex h-full flex-col justify-between bg-background p-8 md:p-10">
@@ -378,7 +378,7 @@ function PlatformPageBody() {
               ))}
             </div>
             <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-              This showcase has space for 12 companies. One placeholder is ready for a company name and details.
+              This showcase features 12 companies from Nizek's previous cohort.
             </p>
           </div>
 
