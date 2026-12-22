@@ -133,7 +133,7 @@ export async function buildHomePage() {
           title: "Ad Space",
           index: "Advertising",
           note: "Live (dummy)",
-          body: "AI-powered digital advertising infrastructure for the regional out-of-home media industry.",
+          body: "AI-powered digital advertising infrastructure for the regional out-of-home media industry. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE · Within 3 months.",
         },
         {
           title: "Hazawy",

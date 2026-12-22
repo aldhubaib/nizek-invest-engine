@@ -312,6 +312,8 @@ function PlatformPageBody() {
                 sector: "Advertising",
                 status: "Live (dummy)",
                 desc: "AI-powered digital advertising infrastructure for the regional out-of-home media industry.",
+                operatingMarkets: "🇰🇼 Kuwait · 🇶🇦 Qatar",
+                upcomingExpansion: "🇦🇪 UAE · Within 3 months",
               },
               {
                 name: "Hazawy",
@@ -388,6 +390,14 @@ function PlatformPageBody() {
                     </div>
                     <div className="display-xl mt-10 text-4xl md:text-5xl">{c.name}</div>
                     <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{c.desc}</p>
+                    {"operatingMarkets" in c && (
+                      <div className="mt-8 border-t border-border pt-6">
+                        <p className="text-sm text-subtle">Operating markets</p>
+                        <p className="mt-3 text-sm leading-relaxed">{c.operatingMarkets}</p>
+                        <p className="mt-5 text-sm text-subtle">Upcoming expansion</p>
+                        <p className="mt-3 text-sm leading-relaxed">{c.upcomingExpansion}</p>
+                      </div>
+                    )}
                   </div>
                 </Reveal>
               ))}
