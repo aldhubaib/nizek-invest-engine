@@ -133,25 +133,21 @@ export async function buildHomePage() {
           title: "Ad Space",
           index: "Previous cohort",
           body: "A regional Digital Out-of-Home advertising platform currently being built inside the Nizek Venture Studio.",
-          note: null,
         },
         {
           title: "Hazawy",
           index: "Previous cohort",
           body: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
-          note: null,
         },
         {
           title: "Hesah",
           index: "Previous cohort",
           body: "A Dubai-based real estate tokenization broker-dealer.",
-          note: null,
         },
         ...Array.from({ length: 9 }, (_, i) => ({
           title: `Company ${String(i + 4).padStart(2, "0")}`,
           index: "Company placeholder",
           body: "Company name and description to be added.",
-          note: null,
         })),
       ],
 
