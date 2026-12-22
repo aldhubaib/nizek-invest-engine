@@ -321,8 +321,15 @@ function PlatformPageBody() {
                 milestoneLabel: "Next milestone",
                 milestone: "Preparing for Seed funding within approximately four months.",
               },
+              ...Array.from({ length: 10 }, (_, i) => ({
+                name: `Company ${String(i + 3).padStart(2, "0")}`,
+                eyebrow: "Company placeholder",
+                desc: "Company name and description to be added.",
+                milestoneLabel: "Next milestone",
+                milestone: "Details to be added.",
+              })),
               ].map((c, i) => (
-                <Reveal key={c.name} delay={i * 120}>
+                <Reveal key={c.name} delay={(i % 2) * 120}>
                   <div className="flex h-full flex-col justify-between bg-background p-8 md:p-10">
                     <div className="label-xs text-subtle">{c.eyebrow}</div>
                     <div className="display-xl mt-10 text-4xl md:text-5xl">{c.name}</div>
@@ -336,14 +343,14 @@ function PlatformPageBody() {
               ))}
             </div>
             <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-              More companies will be added to this showcase.
+              This showcase has space for 12 companies. Ten placeholders are ready for company names and details.
             </p>
           </div>
 
           <Reveal>
             <div className="mt-px border border-border bg-background p-8 md:p-10">
               <p className="max-w-4xl text-xl leading-snug md:text-2xl">
-                Every company shown here is a real venture that has been built or is currently being
+                Every named company shown here is a real venture that has been built or is currently being
                 built through the Nizek Venture Studio.
               </p>
               <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">

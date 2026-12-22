@@ -106,8 +106,8 @@ export async function buildHomePage() {
         "Products shipped — selected product logos, with six temporary placeholders pending the final brand assets.",
         "Success stories — Dabdoob and Provin demonstrate Nizek’s experience building, scaling and supporting companies.",
         "Previous cohort — Ad Space and Hazawy are companies from Nizek’s previous cohort, progressing toward their next milestones.",
-        "More companies will be added to this showcase.",
-        "Every company shown here is a real venture that has been built or is currently being built through the Nizek Venture Studio.",
+        "This showcase has space for 12 companies. Ten placeholders are ready for company names and details.",
+        "Every named company shown here is a real venture that has been built or is currently being built through the Nizek Venture Studio.",
         "Our portfolio spans multiple stages — from successful exits and funded companies to ventures currently under construction. We believe investors should evaluate our ability to repeatedly build companies, not just individual success stories.",
       ],
       metrics: [
@@ -141,6 +141,12 @@ export async function buildHomePage() {
           body: "A modern commerce platform currently being built inside the Nizek Venture Studio.",
           note: "Next milestone — preparing for Seed funding within approximately four months.",
         },
+        ...Array.from({ length: 10 }, (_, i) => ({
+          title: `Company ${String(i + 3).padStart(2, "0")}`,
+          index: "Company placeholder",
+          body: "Company name and description to be added.",
+          note: "Next milestone — details to be added.",
+        })),
       ],
 
 

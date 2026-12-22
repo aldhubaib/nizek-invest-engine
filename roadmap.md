@@ -1,6 +1,7 @@
 # Roadmap
 
 ## Current request
+- [x] Expand the previous-cohort showcase to 12 cards: Ad Space, Hazawy, and ten company placeholders.
 - [x] Separate Why Nizek success stories from previous-cohort companies; synchronize presentation content.
 - [x] Add six clearly marked temporary product-logo placeholders as requested by the owner.
 
