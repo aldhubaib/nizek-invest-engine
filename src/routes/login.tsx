@@ -1,7 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import { useState } from "react";
 
 import { lovable } from "@/integrations/lovable/index";
+import { supabase } from "@/integrations/supabase/client";
 
 function safeNext(next: string | undefined) {
   if (!next) return "/";
@@ -14,6 +15,15 @@ export const Route = createFileRoute("/login")({
   validateSearch: (s: Record<string, unknown>) => ({
     next: typeof s["next"] === "string" ? (s["next"] as string) : "",
   }),
+  beforeLoad: async ({ search }) => {
+    const { data, error } = await supabase.auth.getUser();
+    if (error || !data.user) return;
+    const { data: isAdmin } = await supabase.rpc("has_role", {
+      _user_id: data.user.id,
+      _role: "admin",
+    });
+    if (isAdmin) throw redirect({ href: safeNext(search.next) });
+  },
   head: () => ({
     meta: [
       { title: "Sign in — NIZEK Investor Hub" },
