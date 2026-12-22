@@ -143,24 +143,6 @@ export async function buildHomePage() {
           body: "A personalized children's publishing platform combining customized storytelling, illustrations and on-demand production to deliver unique reading experiences at scale. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
         },
         {
-          title: "Hesah",
-          index: "Financial Technology",
-          note: "In Development",
-          body: "A real estate tokenization brokerage platform designed to democratize property investment through fractional ownership and digital asset trading. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
-        },
-        {
-          title: "AiHub",
-          index: "Artificial Intelligence",
-          note: "Launching Soon",
-          body: "An AI-powered creative marketplace connecting businesses with AI content creators, enabling scalable and cost-efficient video production. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
-        },
-        {
-          title: "Sawa",
-          index: "Retail Technology",
-          note: "In Development",
-          body: "An AI-powered shopping intelligence platform helping consumers discover products, compare alternatives and make more informed purchasing decisions. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
-        },
-        {
           title: "Gear",
           index: "Mobility & Transportation",
           note: "Launched",
@@ -195,6 +177,24 @@ export async function buildHomePage() {
           index: "Automotive Technology",
           note: "Launched",
           body: "A vehicle maintenance platform designed for commercial fleets, helping logistics and delivery companies reduce operational downtime and simplify maintenance management. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
+        },
+        {
+          title: "AiHub",
+          index: "Artificial Intelligence",
+          note: "Launching Soon",
+          body: "An AI-powered creative marketplace connecting businesses with AI content creators, enabling scalable and cost-efficient video production. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
+        },
+        {
+          title: "Hesah",
+          index: "Financial Technology",
+          note: "In Development",
+          body: "A real estate tokenization brokerage platform designed to democratize property investment through fractional ownership and digital asset trading. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
+        },
+        {
+          title: "Sawa",
+          index: "Retail Technology",
+          note: "In Development",
+          body: "An AI-powered shopping intelligence platform helping consumers discover products, compare alternatives and make more informed purchasing decisions. Operating markets: Kuwait · Qatar. Upcoming expansion: UAE.",
         },
         {
           title: "Hopo",

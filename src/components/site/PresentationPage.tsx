@@ -339,24 +339,6 @@ function PlatformPageBody() {
                 desc: "A personalized children's publishing platform combining customized storytelling, illustrations and on-demand production to deliver unique reading experiences at scale.",
               },
               {
-                name: "Hesah",
-                sector: "Financial Technology",
-                status: "In Development",
-                desc: "A real estate tokenization brokerage platform designed to democratize property investment through fractional ownership and digital asset trading.",
-              },
-              {
-                name: "AiHub",
-                sector: "Artificial Intelligence",
-                status: "Launching Soon",
-                desc: "An AI-powered creative marketplace connecting businesses with AI content creators, enabling scalable and cost-efficient video production.",
-              },
-              {
-                name: "Sawa",
-                sector: "Retail Technology",
-                status: "In Development",
-                desc: "An AI-powered shopping intelligence platform helping consumers discover products, compare alternatives and make more informed purchasing decisions.",
-              },
-              {
                 name: "Gear",
                 sector: "Mobility & Transportation",
                 status: "Launched",
@@ -391,6 +373,24 @@ function PlatformPageBody() {
                 sector: "Automotive Technology",
                 status: "Launched",
                 desc: "A vehicle maintenance platform designed for commercial fleets, helping logistics and delivery companies reduce operational downtime and simplify maintenance management.",
+              },
+              {
+                name: "AiHub",
+                sector: "Artificial Intelligence",
+                status: "Launching Soon",
+                desc: "An AI-powered creative marketplace connecting businesses with AI content creators, enabling scalable and cost-efficient video production.",
+              },
+              {
+                name: "Hesah",
+                sector: "Financial Technology",
+                status: "In Development",
+                desc: "A real estate tokenization brokerage platform designed to democratize property investment through fractional ownership and digital asset trading.",
+              },
+              {
+                name: "Sawa",
+                sector: "Retail Technology",
+                status: "In Development",
+                desc: "An AI-powered shopping intelligence platform helping consumers discover products, compare alternatives and make more informed purchasing decisions.",
               },
               {
                 name: "Hopo",
