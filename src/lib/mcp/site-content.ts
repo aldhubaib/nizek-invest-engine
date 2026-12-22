@@ -103,7 +103,7 @@ export async function buildHomePage() {
       body: [
         "An investor is not funding Nizek to first assemble a venture studio. The teams, disciplines and operating routines required to create companies are already in place and already in use.",
         "The capital is not being used to discover whether Nizek can build companies. It is being used to apply an existing capability across a larger portfolio.",
-        "Products shipped — selected product logos, with six temporary placeholders pending the final brand assets.",
+        "Products shipped — Through our CTO-as-a-service offering, we provide technology leadership and have shipped these products for our clients.",
         "Success stories — Dabdoob and Provin demonstrate Nizek’s experience building, scaling and supporting companies.",
         "Previous cohort — Before bringing our venture-building model to market, we tested it through our own cohort of companies. The previous cohort below reflects that experience.",
         "This showcase has space for 12 companies. Ten placeholders are ready for company names and details.",

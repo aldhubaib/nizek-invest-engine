@@ -237,7 +237,7 @@ function PlatformPageBody() {
         <div className="mt-24">
           <div className="label-xs">Products shipped</div>
           <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Selected product logos — temporary placeholders pending the final brand assets.
+            Through our CTO-as-a-service offering, we provide technology leadership and have shipped these products for our clients.
           </p>
           <div className="mt-10 grid grid-cols-2 gap-px border border-border bg-border md:grid-cols-3 lg:grid-cols-6">
             {["01", "02", "03", "04", "05", "06"].map((index, i) => (
