@@ -382,7 +382,7 @@ function PlatformPageBody() {
               ].map((c, i) => (
                 <Reveal key={c.name} delay={(i % 2) * 120}>
                   <div className="flex h-full flex-col justify-between bg-background p-8 md:p-10">
-                    <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-4">
+                    <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4">
                       <span className="label-xs min-w-0 text-subtle">{c.sector}</span>
                       <span className="label-xs border border-border px-2 py-1 text-subtle">{c.status}</span>
                     </div>
