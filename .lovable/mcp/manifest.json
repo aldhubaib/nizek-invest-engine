@@ -507,7 +507,7 @@
                   "type": "null"
                 }
               ],
-              "description": "Startups built each year. Default 10."
+              "description": "Startups built each year. Default 4 (one per quarter, 20 over five years)."
             },
             "successesPerYear": {
               "anyOf": [
