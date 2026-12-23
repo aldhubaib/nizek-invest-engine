@@ -3,6 +3,7 @@ import ahmedAljoanPhoto from "@/assets/ahmed-aljoan.png.asset.json";
 import abdulazizAlaessaPhoto from "@/assets/abdulaziz-alaessa.png.asset.json";
 import lulwahAbdullahPhoto from "@/assets/lulwah-abdullah.png.asset.json";
 import bashierNouriPhoto from "@/assets/bashier-nouri.png.asset.json";
+import khaledAlajmiPhoto from "@/assets/khaled-alajmi.png.asset.json";
 
 export type TeamMember = {
   name: string;
@@ -73,11 +74,11 @@ export const team: TeamMember[] = [
     linkedin: "",
   },
   {
-    name: "Team Member 05",
-    role: "Public Relations Lead",
-    responsibility: "Reputation & Media",
-    bio: "Builds the public narrative for each venture and manages media relationships across the GCC.",
-    photo: "",
+    name: "Khaled Alajmi",
+    role: "Digital Marketing",
+    responsibility: "Growth & Performance Acquisition",
+    bio: "Drives digital acquisition, paid campaigns and measurable user growth across portfolio ventures.",
+    photo: khaledAlajmiPhoto.url,
     linkedin: "",
   },
 ];
