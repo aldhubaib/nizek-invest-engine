@@ -475,14 +475,14 @@ export async function buildHomePage() {
       subheadline:
         "Nizek Venture Studio is led by operators who build companies, not by an organisational chart. Leadership sets the direction; a shared capability set is applied to every venture in the portfolio.",
       body: [
-        "Founder & Managing Partner — Abdulaziz Al-Dhubaib leads the venture studio end to end: identifies high-potential founders, shapes venture strategy, oversees product direction, leads technology decisions, guides company building, works directly with founders throughout the venture lifecycle and is responsible for portfolio quality.",
+        "Founder & Managing Partner — Abdulaziz leads the venture studio end to end — selecting the founders Nizek partners with, setting the strategy for each venture, and staying involved in product and technology decisions from first build through scale.",
         "Venture Studio Team — Ahmed Aljoan (Fund Advisor — fund strategy & governance), Abdulaziz Alaessa (Product Lead — product strategy & validation), Lulwah Abdullah (Marketing Manager — brand & go-to-market), Bashier Nouri (Project Manager — execution & delivery operations), Khaled Alajmi (Digital Marketing — growth & performance acquisition).",
         "Every venture receives: Product Strategy, Technology Leadership, Technical Architecture, Product Design, Brand Strategy, Public Relations, Go-To-Market Validation, AI & Automation, Founder Support, Hiring Support, Operational Guidance.",
         "A venture studio is defined by its ability to repeatedly build companies—not by the number of people on its organisational chart.",
         "The same leadership team, systems and operating experience are applied across every company inside the portfolio.",
       ],
       cards: [],
-      ui: ui({ layout: "founder profile + leadership cards + capability grid", columns: 4, hasImage: true }),
+      ui: ui({ layout: "six matching team cards in a three-column grid + capability grid", columns: 3, hasImage: true }),
     },
     {
       ...empty,
@@ -1005,7 +1005,7 @@ export async function buildHomePage() {
     {
       title: team.founder.name,
       note: team.founder.role,
-      body: `${team.founderSummary} Role inside the venture studio: ${team.founderRole.join("; ")}.`,
+      body: team.founderSummary,
     },
     ...team.team.map((t) => ({
       title: t.name,

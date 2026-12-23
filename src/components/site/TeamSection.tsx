@@ -1,7 +1,6 @@
 import { Reveal, Section, SectionHeading } from "@/components/ui/primitives";
 import {
   founder,
-  founderRole,
   founderSummary,
   team,
   ventureCapabilities,
@@ -20,7 +19,7 @@ function initials(name: string) {
 
 function Portrait({ member, className }: { member: TeamMember; className?: string }) {
   return (
-    <div className={`relative aspect-[3/4] w-full overflow-hidden border border-border ${className ?? ""}`}>
+    <div className={`team-portrait relative aspect-[3/4] w-full overflow-hidden border border-border ${className ?? ""}`}>
       {member.photo ? (
         <img
           src={member.photo}
@@ -46,52 +45,12 @@ export function TeamSection() {
         lede="Nizek Venture Studio is led by operators who build companies, not by an organisational chart. Leadership sets the direction; a shared capability set is applied to every venture in the portfolio."
       />
 
-      {/* Part 1 — Founder & Managing Partner */}
+      {/* Venture Studio Team — one consistent card for every member */}
       <Reveal delay={80}>
-        <div className="grid grid-cols-1 gap-px border border-border bg-border lg:grid-cols-[minmax(0,440px)_1fr]">
-          <div className="bg-background p-6 md:p-8">
-            <Portrait member={founder} />
-          </div>
-          <div className="flex flex-col justify-center bg-background p-10 md:p-14">
-            <div className="label-xs">Founder &amp; Managing Partner</div>
-            <h3 className="display-xl mt-6 text-4xl md:text-6xl">{founder.name}</h3>
-            <div className="mt-4 text-sm text-muted-foreground">{founder.role}</div>
-            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-              {founderSummary}
-            </p>
-
-            <div className="mt-10 border-t border-border pt-8">
-              <div className="label-xs text-subtle">Role inside the venture studio</div>
-              <ul className="mt-6 grid grid-cols-1 gap-x-10 gap-y-4 sm:grid-cols-2">
-                {founderRole.map((item) => (
-                  <li key={item} className="flex gap-4 text-sm leading-relaxed text-foreground">
-                    <span className="num text-[11px] text-subtle">—</span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {founder.linkedin && (
-              <a
-                href={founder.linkedin}
-                target="_blank"
-                rel="noreferrer noopener"
-                className="label-xs mt-10 inline-flex w-fit border border-border-strong px-5 py-3 transition-colors hover:bg-foreground hover:text-background"
-              >
-                LinkedIn
-              </a>
-            )}
-          </div>
-        </div>
-      </Reveal>
-
-      {/* Part 2 — Venture Studio Team (5 placeholders) */}
-      <Reveal delay={130}>
-        <div className="mt-16">
+        <div>
           <div className="label-xs mb-8">Venture Studio Team</div>
-          <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-5">
-            {team.map((member, i) => (
+          <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+            {[{ ...founder, bio: founderSummary }, ...team].map((member, i) => (
               <div key={member.name} className="flex h-full flex-col bg-background p-5 md:p-6">
                 <Portrait member={member} />
                 <div className="num mt-5 text-[11px] text-subtle">

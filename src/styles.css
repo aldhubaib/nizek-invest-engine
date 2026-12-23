@@ -273,12 +273,12 @@ input[type="range"]::-moz-range-thumb {
     zoom: 0.65;
   }
 
-  .investor-presentation .aspect-\[3\/4\] {
+  .investor-presentation .team-portrait {
     aspect-ratio: auto;
     height: 360px;
   }
 
-  .investor-presentation .aspect-\[3\/4\] img {
+  .investor-presentation .team-portrait img {
     object-fit: contain;
   }
 
