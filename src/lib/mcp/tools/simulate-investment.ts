@@ -8,7 +8,7 @@ export default defineTool({
     "Run NIZEK's venture-studio financial model for a chosen number of ownership seats and assumptions. Returns portfolio value, NIZEK equity value, investor value, profit, MOIC, IRR, the five yearly cohorts, and real-estate / public-market benchmarks.",
   inputSchema: {
     seats: z.number().int().min(1).max(6).describe("Ownership seats, 1-6. Each seat is 5%."),
-    startupsPerYear: z.number().int().min(1).max(50).nullable().describe("Startups built each year. Default 10."),
+    startupsPerYear: z.number().int().min(1).max(50).nullable().describe("Startups built each year. Default 4 (one per quarter, 20 over five years)."),
     successesPerYear: z
       .number()
       .int()

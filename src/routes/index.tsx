@@ -14,7 +14,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "NIZEK is a GCC venture creation platform building ten startups a year. Six ownership seats — model the outcome live.",
+          "NIZEK is a GCC venture creation platform building one startup each quarter — 20 startups over five years. Six ownership seats — model the outcome live.",
       },
       { property: "og:title", content: "We Don't Invest in Startups. We Build Them. — NIZEK" },
       {

@@ -87,7 +87,7 @@ export async function buildHomePage() {
       headline: "We Don't Invest in Startups. We Build Them.",
       subheadline: null,
       body: [
-        "Since 2009, Nizek has been building technology companies, products, and engineering teams across the GCC. Today, we are transforming that experience into a structured venture creation platform capable of launching multiple startups every year.",
+        "Nizek creates technology companies from the ground up — the idea, the founder, the product and the team — and turns that capability into a repeatable venture engine for the GCC. We build one startup each quarter — 20 startups over five years.",
       ],
       cta: [{ label: "Explore the Investment", target: "#model" }, { label: "Save as PDF" }],
       ui: ui({ layout: "hero", columns: 1, hasInteractiveControl: true }),
@@ -512,13 +512,13 @@ export async function buildHomePage() {
       section_id: "diversification",
       section_order: 11,
       eyebrow: "10 — Diversification",
-      headline: "One Investment. Fifty Opportunities.",
+      headline: "One Investment. Twenty Opportunities.",
       subheadline:
-        "Backing a single startup is a binary bet: it works, or the capital is gone. Participating across a studio portfolio spreads that same commitment over 50+ companies built on shared infrastructure — no single outcome decides the result.",
+        "Backing a single startup is a binary bet: it works, or the capital is gone. Participating across a studio portfolio spreads that same commitment over 20 companies built on shared infrastructure — no single outcome decides the result.",
       body: ["Diversification reduces dependence on any single company's success."],
       metrics: [
         { label: "One startup", value: "1", note: "company carries the entire outcome" },
-        { label: "The Nizek portfolio", value: "50+", note: "companies over five annual cohorts" },
+        { label: "The Nizek portfolio", value: "20", note: "one startup each quarter over five years" },
       ],
       lists: [
         {
@@ -533,7 +533,7 @@ export async function buildHomePage() {
         {
           label: "The Nizek portfolio",
           items: [
-            "Ten new companies built every year, across sectors",
+            "One startup built each quarter, four per year, across sectors",
             "Failures are absorbed by the portfolio, not fatal to it",
             "Shared engineering, marketing and operations lower the cost of each attempt",
             "Multiple independent paths to a meaningful outcome",
@@ -662,7 +662,7 @@ export async function buildHomePage() {
       headline: "Why Investors Win",
       subheadline: null,
       cards: [
-        { title: "Diversification", body: "Exposure to dozens of startups instead of one." },
+        { title: "Diversification", body: "Participation across 20 companies, built one each quarter over five years, means no single startup determines the entire portfolio outcome." },
         { title: "Deal Flow", body: "See opportunities before the market." },
         { title: "Execution", body: "Built by an experienced venture studio." },
         {
@@ -745,7 +745,7 @@ export async function buildHomePage() {
           { label: "Nizek Venture Studio Fund A", note: "Abu Dhabi, UAE" },
           {
             label: "Portfolio companies",
-            note: "Startup 01 through Startup 50+ — every company created through the venture studio is held inside Fund A.",
+            note: "Startup 01 through Startup 20 — every company created through the venture studio is held inside Fund A.",
           },
         ],
       },
@@ -925,15 +925,15 @@ export async function buildHomePage() {
       section_id: "timeline",
       section_order: 21,
       eyebrow: "20 — Timeline",
-      headline: "Fifty Companies In Five Years",
+      headline: "Twenty Startups In Five Years",
       subheadline: null,
-      body: ["Then the portfolio continues to mature well beyond the commitment window."],
+      body: ["One startup each quarter, four per year — 20 startups over five years. Then the portfolio continues to mature well beyond the commitment window."],
       metrics: [
-        { label: "Year 1", value: "10 startups" },
-        { label: "Year 2", value: "20 startups" },
-        { label: "Year 3", value: "30 startups" },
-        { label: "Year 4", value: "40 startups" },
-        { label: "Year 5", value: "50+ startups" },
+        { label: "Year 1", value: "4 startups" },
+        { label: "Year 2", value: "8 startups" },
+        { label: "Year 3", value: "12 startups" },
+        { label: "Year 4", value: "16 startups" },
+        { label: "Year 5", value: "20 startups" },
       ],
       ui: ui({ layout: "timeline strip", columns: 5, theme: "dark" }),
     },
@@ -1019,7 +1019,7 @@ export async function buildHomePage() {
     url: "/",
     title: "We Don't Invest in Startups. We Build Them. — NIZEK",
     meta_description:
-      "NIZEK is a GCC venture creation platform building 10 startups a year. One commitment, fifty companies — model the returns live.",
+      "NIZEK is a GCC venture creation platform building one startup each quarter — 20 startups over five years. One commitment, twenty companies — model the returns live.",
     generated_at: new Date().toISOString(),
     navigation: [
       "Why",

@@ -18,6 +18,9 @@ export const SEAT_OWNERSHIP = 5; // % of Nizek's equity per seat
 export const SEAT_QUARTERLY_COMMITMENT = 15_000; // KD per seat, per quarter, paid in advance
 export const SEAT_ANNUAL_COMMITMENT = SEAT_QUARTERLY_COMMITMENT * 4; // KD per seat, per year
 export const COMMITMENT_YEARS = 5;
+export const STARTUPS_PER_QUARTER = 1;
+export const STARTUPS_PER_YEAR = STARTUPS_PER_QUARTER * 4;
+export const PLANNED_STARTUPS = STARTUPS_PER_YEAR * COMMITMENT_YEARS;
 export const SEAT_MAX_COMMITMENT = SEAT_ANNUAL_COMMITMENT * COMMITMENT_YEARS;
 /** Seats already reserved (1-indexed seat numbers). */
 export const RESERVED_SEATS = [1, 2];
@@ -231,7 +234,7 @@ export function projectInvestment(input: InvestmentInputs): InvestmentResult {
 }
 
 export const defaultInvestmentInputs: InvestmentInputs = {
-  startupsPerYear: 10,
+  startupsPerYear: STARTUPS_PER_YEAR,
   seats: 1,
   successesByYear: [3, 3, 3, 3, 3],
   exitValuesByYear: [
@@ -269,7 +272,7 @@ export const investmentControls: InvestmentControlMeta[] = [
     max: 20,
     step: 1,
     unit: "count",
-    help: "Nizek commits to ten new companies every year for five years.",
+    help: "Nizek builds one startup each quarter: four per year, 20 over five years.",
     group: "Each year",
   },
   {

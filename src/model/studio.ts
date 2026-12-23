@@ -6,6 +6,8 @@
  * ownership of every company created during the commitment window.
  */
 
+import { STARTUPS_PER_YEAR } from "./investment";
+
 export interface StudioInputs {
   annualCommitment: number; // KD per year
   commitmentYears: number;
@@ -197,7 +199,7 @@ export function projectStudio(input: StudioInputs): StudioResult {
 export const defaultStudioInputs: StudioInputs = {
   annualCommitment: 400_000,
   commitmentYears: 5,
-  startupsPerYear: 10,
+  startupsPerYear: STARTUPS_PER_YEAR,
   investorParticipation: 25,
   failureRate: 60,
   smallShare: 22,

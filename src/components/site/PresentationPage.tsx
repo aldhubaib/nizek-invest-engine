@@ -15,6 +15,7 @@ import {
   SEAT_QUARTERLY_COMMITMENT,
   SEAT_OWNERSHIP,
   TOTAL_SEATS,
+  PLANNED_STARTUPS,
   cohortExitControls,
   defaultInvestmentInputs,
   investmentControls,
@@ -185,7 +186,7 @@ function PlatformPageBody() {
             <p className="mt-12 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
               Nizek creates technology companies from the ground up — the idea, the founder, the
               product and the team — and turns that capability into a repeatable venture engine for
-              the GCC.
+              the GCC. We build one startup each quarter — 20 startups over five years.
             </p>
           </Reveal>
           <Reveal delay={240}>
@@ -974,11 +975,11 @@ function PlatformPageBody() {
                 <div>
                   <div className="label-xs">Portfolio companies</div>
                   <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
-                    Startup 01 through Startup 50+ — every company created through the venture studio
+                    Startup 01 through Startup 20 — every company created through the venture studio
                     is held inside Fund A.
                   </p>
                 </div>
-                <div className="num text-5xl text-foreground md:text-7xl">50</div>
+                <div className="num text-5xl text-foreground md:text-7xl">{PLANNED_STARTUPS}</div>
               </div>
             </Reveal>
 
@@ -1151,8 +1152,8 @@ function PlatformPageBody() {
               <div className="num text-xs text-subtle">01</div>
               <div className="display-xl mt-8 text-3xl md:text-4xl">Diversification</div>
               <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-                Participation across 50+ companies means no single startup determines the entire
-                portfolio outcome.
+                Participation across 20 companies, built one each quarter over five years, means no
+                single startup determines the entire portfolio outcome.
               </p>
             </div>
           </Reveal>
