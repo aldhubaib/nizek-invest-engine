@@ -1,5 +1,11 @@
 import { useCallback, useMemo, useState } from "react";
 
+import beebBeebLogo from "@/assets/beeb-beeb-logo.svg.asset.json";
+import dropsLogo from "@/assets/drops-logo.svg.asset.json";
+import naturelandLogo from "@/assets/natureland-logo.svg.asset.json";
+import oncostLogo from "@/assets/oncost-logo.svg.asset.json";
+import taaalLogo from "@/assets/taaal-logo.svg.asset.json";
+import temoorLogo from "@/assets/temoor-logo.svg.asset.json";
 import { trackInvestorEvent } from "@/hooks/useEngagement";
 import { AnimatedNumber } from "@/components/model/AnimatedNumber";
 import { ValueField } from "@/components/model/ValueField";
@@ -241,13 +247,21 @@ function PlatformPageBody() {
             Through our CTO-as-a-service offering, we provide technology leadership and have shipped these products for our clients.
           </p>
           <div className="mt-10 grid grid-cols-2 gap-px border border-border bg-border md:grid-cols-3 lg:grid-cols-6">
-            {["01", "02", "03", "04", "05", "06"].map((index, i) => (
-              <Reveal key={index} delay={i * 60}>
-                <div className="flex h-full min-h-44 flex-col items-center justify-center gap-5 bg-background p-6">
-                  <div aria-hidden="true" className="flex size-14 items-center justify-center rounded-full border-2 border-foreground text-lg font-semibold tracking-tight">
-                    P{index}
-                  </div>
-                  <span className="label-xs text-muted-foreground">Product {index}</span>
+            {[
+              { name: "Beeb Beeb", logo: beebBeebLogo.url },
+              { name: "Drops", logo: dropsLogo.url },
+              { name: "Natureland", logo: naturelandLogo.url },
+              { name: "OnCost", logo: oncostLogo.url },
+              { name: "Taaal", logo: taaalLogo.url },
+              { name: "Temoor", logo: temoorLogo.url },
+            ].map((product, i) => (
+              <Reveal key={product.name} delay={i * 60}>
+                <div className="flex h-full min-h-44 items-center justify-center bg-background p-6">
+                  <img
+                    src={product.logo}
+                    alt={product.name}
+                    className="h-28 w-28 object-contain"
+                  />
                 </div>
               </Reveal>
             ))}
