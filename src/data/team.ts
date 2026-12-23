@@ -40,7 +40,8 @@ export const team: TeamMember[] = [
   {
     name: "Ahmed Aljoan",
     role: "Fund Advisor",
-    bio: "",
+    responsibility: "Fund Strategy & Governance",
+    bio: "Advises on fund structure, investor governance and capital alignment across Nizek Venture Studio Fund A.",
     photo: ahmedAljoanPhoto.url,
     linkedin: "",
   },
