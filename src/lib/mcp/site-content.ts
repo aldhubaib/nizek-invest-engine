@@ -476,7 +476,7 @@ export async function buildHomePage() {
         "Nizek Venture Studio is led by operators who build companies, not by an organisational chart. Leadership sets the direction; a shared capability set is applied to every venture in the portfolio.",
       body: [
         "Founder & Managing Partner — Abdulaziz Al-Dhubaib leads the venture studio end to end: identifies high-potential founders, shapes venture strategy, oversees product direction, leads technology decisions, guides company building, works directly with founders throughout the venture lifecycle and is responsible for portfolio quality.",
-        "Venture Studio Leadership — Product Lead (product strategy & delivery), Public Relations (reputation & media), Marketing (brand & go-to-market).",
+        "Venture Studio Team — 5 placeholder leadership profiles: Product Lead (product strategy & delivery), Engineering Lead (technical architecture & delivery), Design Lead (product design & brand systems), Marketing Lead (brand & go-to-market), Public Relations Lead (reputation & media).",
         "Every venture receives: Product Strategy, Technology Leadership, Technical Architecture, Product Design, Brand Strategy, Public Relations, Go-To-Market Validation, AI & Automation, Founder Support, Hiring Support, Operational Guidance.",
         "A venture studio is defined by its ability to repeatedly build companies—not by the number of people on its organisational chart.",
         "The same leadership team, systems and operating experience are applied across every company inside the portfolio.",

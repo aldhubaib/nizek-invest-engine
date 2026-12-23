@@ -3,6 +3,7 @@ import {
   founder,
   founderRole,
   founderSummary,
+  team,
   ventureCapabilities,
   type TeamMember,
 } from "@/data/team";
@@ -85,8 +86,30 @@ export function TeamSection() {
         </div>
       </Reveal>
 
-
-
+      {/* Part 2 — Venture Studio Team (5 placeholders) */}
+      <Reveal delay={130}>
+        <div className="mt-16">
+          <div className="label-xs mb-8">Venture Studio Team</div>
+          <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-5">
+            {team.map((member, i) => (
+              <div key={member.name} className="flex h-full flex-col bg-background p-5 md:p-6">
+                <Portrait member={member} />
+                <div className="num mt-5 text-[11px] text-subtle">
+                  {String(i + 1).padStart(2, "0")}
+                </div>
+                <h3 className="display-xl mt-2 text-xl leading-tight">{member.name}</h3>
+                <div className="mt-1 text-xs text-muted-foreground">{member.role}</div>
+                {member.responsibility && (
+                  <div className="label-xs mt-4 border-t border-border pt-4 text-subtle">
+                    {member.responsibility}
+                  </div>
+                )}
+                <p className="mt-3 text-xs leading-relaxed text-muted-foreground">{member.bio}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </Reveal>
 
       {/* Part 3 — Shared venture studio capabilities */}
       <Reveal delay={180}>

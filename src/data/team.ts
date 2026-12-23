@@ -34,10 +34,10 @@ export const founderRole: string[] = [
 export const founderSummary =
   "Abdulaziz leads the venture studio end to end — selecting the founders Nizek partners with, setting the strategy for each venture, and staying involved in product and technology decisions from first build through scale.";
 
-/** Venture studio leadership — real roles only. */
+/** Venture studio team — 5 placeholder profiles to be populated with names and portraits. */
 export const team: TeamMember[] = [
   {
-    name: "Product Lead",
+    name: "Team Member 01",
     role: "Product Lead",
     responsibility: "Product Strategy & Delivery",
     bio: "Translates validated problems into product strategy, roadmaps and shipped software across the portfolio.",
@@ -45,18 +45,34 @@ export const team: TeamMember[] = [
     linkedin: "",
   },
   {
-    name: "Public Relations",
-    role: "Public Relations",
-    responsibility: "Reputation & Media",
-    bio: "Builds the public narrative for each venture and manages media relationships across the GCC.",
+    name: "Team Member 02",
+    role: "Engineering Lead",
+    responsibility: "Technical Architecture & Delivery",
+    bio: "Leads software architecture, engineering standards and production delivery for every studio venture.",
     photo: "",
     linkedin: "",
   },
   {
-    name: "Marketing",
-    role: "Marketing",
+    name: "Team Member 03",
+    role: "Design Lead",
+    responsibility: "Product Design & Brand Systems",
+    bio: "Shapes interface design, user experience and visual identity across all portfolio companies.",
+    photo: "",
+    linkedin: "",
+  },
+  {
+    name: "Team Member 04",
+    role: "Marketing Lead",
     responsibility: "Brand & Go-To-Market",
     bio: "Owns brand positioning and the go-to-market motion applied to every company the studio launches.",
+    photo: "",
+    linkedin: "",
+  },
+  {
+    name: "Team Member 05",
+    role: "Public Relations Lead",
+    responsibility: "Reputation & Media",
+    bio: "Builds the public narrative for each venture and manages media relationships across the GCC.",
     photo: "",
     linkedin: "",
   },
