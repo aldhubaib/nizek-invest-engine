@@ -19,7 +19,7 @@ export type TeamMember = {
 /** Founding partner — centerpiece of the section. */
 export const founder: TeamMember = {
   name: "Abdulaziz Al-Dhubaib",
-  role: "Founder & Managing Partner",
+  role: "Founder & CEO",
   photo: founderPhoto.url,
   linkedin: "",
   bio: "Abdulaziz has been building technology companies since 2009.",

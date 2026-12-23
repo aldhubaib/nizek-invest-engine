@@ -475,7 +475,7 @@ export async function buildHomePage() {
       subheadline:
         "Nizek Venture Studio is led by operators who build companies, not by an organisational chart. Leadership sets the direction; a shared capability set is applied to every venture in the portfolio.",
       body: [
-        "Founder & Managing Partner — Abdulaziz leads the venture studio end to end — selecting the founders Nizek partners with, setting the strategy for each venture, and staying involved in product and technology decisions from first build through scale.",
+        "Founder & CEO — Abdulaziz leads the venture studio end to end — selecting the founders Nizek partners with, setting the strategy for each venture, and staying involved in product and technology decisions from first build through scale.",
         "Venture Studio Team — Ahmed Aljoan (Fund Advisor — fund strategy & governance), Abdulaziz Alaessa (Product Lead — product strategy & validation), Lulwah Abdullah (Marketing Manager — brand & go-to-market), Bashier Nouri (Project Manager — execution & delivery operations), Khaled Alajmi (Digital Marketing — growth & performance acquisition).",
         "Every venture receives: Product Strategy, Technology Leadership, Technical Architecture, Product Design, Brand Strategy, Public Relations, Go-To-Market Validation, AI & Automation, Founder Support, Hiring Support, Operational Guidance.",
         "A venture studio is defined by its ability to repeatedly build companies—not by the number of people on its organisational chart.",
