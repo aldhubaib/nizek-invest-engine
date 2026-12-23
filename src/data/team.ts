@@ -2,6 +2,7 @@ import founderPhoto from "@/assets/abdulaziz-aldhubaib.png.asset.json";
 import ahmedAljoanPhoto from "@/assets/ahmed-aljoan.png.asset.json";
 import abdulazizAlaessaPhoto from "@/assets/abdulaziz-alaessa.png.asset.json";
 import lulwahAbdullahPhoto from "@/assets/lulwah-abdullah.png.asset.json";
+import bashierNouriPhoto from "@/assets/bashier-nouri.png.asset.json";
 
 export type TeamMember = {
   name: string;
@@ -64,11 +65,11 @@ export const team: TeamMember[] = [
     linkedin: "",
   },
   {
-    name: "Team Member 04",
-    role: "Design Lead",
-    responsibility: "Product Design & Brand Systems",
-    bio: "Shapes interface design, user experience and visual identity across all portfolio companies.",
-    photo: "",
+    name: "Bashier Nouri",
+    role: "Project Manager",
+    responsibility: "Execution & Delivery Operations",
+    bio: "Coordinates sprint execution, timelines and cross-functional delivery across every venture in the studio.",
+    photo: bashierNouriPhoto.url,
     linkedin: "",
   },
   {
