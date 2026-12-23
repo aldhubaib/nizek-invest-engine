@@ -1,6 +1,7 @@
 import founderPhoto from "@/assets/abdulaziz-aldhubaib.png.asset.json";
 import ahmedAljoanPhoto from "@/assets/ahmed-aljoan.png.asset.json";
 import abdulazizAlaessaPhoto from "@/assets/abdulaziz-alaessa.png.asset.json";
+import lulwahAbdullahPhoto from "@/assets/lulwah-abdullah.png.asset.json";
 
 export type TeamMember = {
   name: string;
@@ -55,18 +56,18 @@ export const team: TeamMember[] = [
     linkedin: "",
   },
   {
-    name: "Team Member 03",
-    role: "Design Lead",
-    responsibility: "Product Design & Brand Systems",
-    bio: "Shapes interface design, user experience and visual identity across all portfolio companies.",
-    photo: "",
+    name: "Lulwah Abdullah",
+    role: "Marketing Manager",
+    responsibility: "Brand & Go-To-Market",
+    bio: "Owns brand positioning and the go-to-market motion applied to every company the studio launches.",
+    photo: lulwahAbdullahPhoto.url,
     linkedin: "",
   },
   {
     name: "Team Member 04",
-    role: "Marketing Lead",
-    responsibility: "Brand & Go-To-Market",
-    bio: "Owns brand positioning and the go-to-market motion applied to every company the studio launches.",
+    role: "Design Lead",
+    responsibility: "Product Design & Brand Systems",
+    bio: "Shapes interface design, user experience and visual identity across all portfolio companies.",
     photo: "",
     linkedin: "",
   },
