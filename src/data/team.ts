@@ -1,4 +1,5 @@
 import founderPhoto from "@/assets/abdulaziz-aldhubaib.png.asset.json";
+import ahmedAljoanPhoto from "@/assets/ahmed-aljoan.png.asset.json";
 
 export type TeamMember = {
   name: string;
@@ -34,14 +35,13 @@ export const founderRole: string[] = [
 export const founderSummary =
   "Abdulaziz leads the venture studio end to end — selecting the founders Nizek partners with, setting the strategy for each venture, and staying involved in product and technology decisions from first build through scale.";
 
-/** Venture studio team — 5 placeholder profiles to be populated with names and portraits. */
+/** Venture studio team — advisors and leadership profiles. */
 export const team: TeamMember[] = [
   {
-    name: "Team Member 01",
-    role: "Product Lead",
-    responsibility: "Product Strategy & Delivery",
-    bio: "Translates validated problems into product strategy, roadmaps and shipped software across the portfolio.",
-    photo: "",
+    name: "Ahmed Aljoan",
+    role: "Fund Advisor",
+    bio: "",
+    photo: ahmedAljoanPhoto.url,
     linkedin: "",
   },
   {

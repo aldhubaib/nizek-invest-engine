@@ -26,7 +26,7 @@ function Portrait({ member, className }: { member: TeamMember; className?: strin
           src={member.photo}
           alt={`${member.name}, ${member.role}`}
           loading="lazy"
-          className="h-full w-full object-cover grayscale transition-transform duration-700 hover:scale-[1.03]"
+          className="h-full w-full object-cover object-top grayscale transition-transform duration-700 hover:scale-[1.03]"
         />
       ) : (
         <div className="flex h-full w-full items-center justify-center bg-muted/20">
@@ -104,7 +104,9 @@ export function TeamSection() {
                     {member.responsibility}
                   </div>
                 )}
-                <p className="mt-3 text-xs leading-relaxed text-muted-foreground">{member.bio}</p>
+                {member.bio && (
+                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">{member.bio}</p>
+                )}
               </div>
             ))}
           </div>
