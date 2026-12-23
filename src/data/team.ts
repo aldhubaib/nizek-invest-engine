@@ -41,7 +41,7 @@ export const team: TeamMember[] = [
     name: "Ahmed Aljoan",
     role: "Fund Advisor",
     responsibility: "Fund Strategy & Governance",
-    bio: "Advises on fund structure, investor governance and capital alignment across Nizek Venture Studio Fund A.",
+    bio: "Advises on fund structure, investor governance and capital alignment across Nizek Venture Studio.",
     photo: ahmedAljoanPhoto.url,
     linkedin: "",
   },
